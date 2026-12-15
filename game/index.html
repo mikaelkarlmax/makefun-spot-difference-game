@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KEBUN KEMBAR — 6 scenes, 60 fair differences, magnifier + full keyboard play</title>
+<style>
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; min-height: 100vh; display: flex; flex-direction: column;
+    align-items: center; justify-content: center; gap: 10px; padding: 12px;
+    background: linear-gradient(160deg, #fdf3d8, #f0d9ae);
+    font-family: "Trebuchet MS", "Segoe UI", system-ui, sans-serif; color: #2d2118;
+  }
+  canvas {
+    width: min(1220px, 98vw); height: auto; border-radius: 20px;
+    box-shadow: 0 14px 44px rgba(90, 55, 25, 0.35); cursor: crosshair; background: #fdf3d8;
+  }
+  .bar { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; }
+  button {
+    font: bold 16px "Trebuchet MS", "Segoe UI", system-ui, sans-serif;
+    padding: 10px 18px; border-radius: 999px; border: 3px solid #2d2118;
+    background: #fff6e3; color: #2d2118; cursor: pointer;
+  }
+  button:hover { background: #ffd166; }
+  button:active { transform: translateY(1px); }
+  .hint { font-size: 14px; color: #7a5c3e; text-align: center; margin: 0; }
+</style>
+</head>
+<body>
+<canvas id="game" width="1220" height="668" aria-label="KEBUN KEMBAR, permainan cari perbedaan"></canvas>
+<div class="bar">
+  <button id="btn-hint" type="button">Hint (3x, -50)</button>
+  <button id="btn-lens" type="button">Lensa 2x (M)</button>
+  <button id="btn-map" type="button">Peta Scene</button>
+  <button id="btn-next" type="button">Scene Berikut (N)</button>
+  <button id="btn-pause" type="button">Jeda (P)</button>
+  <button id="btn-restart" type="button">Ulang Scene (R)</button>
+  <button id="btn-sound" type="button">Suara: Hidup</button>
+</div>
+<p class="hint">6 scene · 60 perbedaan adil · klik panel mana pun · panah + Enter untuk bidik keyboard · klik kanan = lensa</p>
+<script src="src/config.js"></script>
+<script src="src/scenes.js"></script>
+<script src="src/differences.js"></script>
+<script src="src/audio.js"></script>
+<script src="src/render.js"></script>
+<script src="src/hud.js"></script>
+<script src="src/input.js"></script>
+<script src="src/main.js"></script>
+<script src="src/shots.js"></script>
+</body>
+</html>
